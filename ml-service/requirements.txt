@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic
+
+# For RAG and embeddings
+faiss-cpu
+sentence-transformers
+numpy
+
+# For file uploads
+python-multipart
+
+# For STT and TTS (placeholders for now)
+# whisper
+# coqui-tts

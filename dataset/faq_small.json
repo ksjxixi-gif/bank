@@ -1,0 +1,30 @@
+[
+{
+"id": "faq_001",
+"intent": "account_opening",
+"question": "كيف أفتح حساب جاري؟",
+"answer": "لفتح حساب جاري تحتاج إلى هوية وطنية، إثبات سكن، وملء استمارة فتح حساب في أقرب فرع. يمكنك أيضًا التقديم عبر موقعنا بزيارة صفحة 'فتح حساب'.",
+"language": "ar",
+"tags": ["account","opening","branch"]
+},
+{
+"id": "faq_002",
+"intent": "account_balance",
+"question": "What is my current account balance?",
+"answer": "You can check your current balance via online banking, mobile app, or by visiting an ATM.",
+"language": "en",
+"tags": ["balance","account"]
+},
+{
+"id": "conv_001",
+"intent": "transfer_flow",
+"dialogs": [
+{"role":"user","text":"أريد تحويل 200 دينار إلى محمد الغنام"},
+{"role":"bot","text":"هل تريد التحويل من الحساب الجاري أم التوفير؟"},
+{"role":"user","text":"من الحساب الجاري"},
+{"role":"bot","text":"حسناً، تم إنشاء طلب التحويل: 200 JD إلى محمد الغنام. هل تؤكد؟"}
+],
+"language":"ar",
+"tags":["transfer","confirmation"]
+}
+]
